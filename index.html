@@ -1294,9 +1294,18 @@ html[data-touch="1"] .tbl tr.clickable{position:relative}
 }
 
 </style>
+<style>
+/* Field marketing module — isolated styles, respects MECADES light/dark theme */
+.mkt-page{--mkt-ink:#203449;--mkt-muted:#657789;--mkt-line:#dce5ec;--mkt-bg:#fff;--mkt-soft:#f4f7fa;--mkt-accent:#b23a2f;--mkt-green:#267254;color:var(--mkt-ink);max-width:1360px;margin:0 auto;padding:10px 2px 30px}.mkt-hero{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 28px;border-radius:22px;background:linear-gradient(115deg,#243c52,#3a5268 62%,#596f81);color:white;box-shadow:0 14px 32px #22384a22}.mkt-eyebrow{font-size:11px;letter-spacing:.08em;opacity:.78}.mkt-hero h2{font-size:clamp(22px,4vw,32px);margin:7px 0;font-weight:800}.mkt-hero p{margin:0;color:#e2e9ee;font-size:13px}.mkt-stat{min-width:102px;text-align:center;padding:13px 17px;border:1px solid #ffffff40;border-radius:16px;background:#ffffff12;backdrop-filter:blur(8px)}.mkt-stat b{display:block;font-size:26px}.mkt-stat small{font-size:11px;color:#e2e9ee}.mkt-alert{margin:14px 0;padding:11px 14px;border:1px solid #b9d5c7;border-radius:12px;background:#eff8f2;color:#276143;font-size:12px;line-height:1.9}.mkt-alert.bad{border-color:#e7b8b5;background:#fff1f0;color:#9b342d}.mkt-alert.good{border-color:#b9d5c7;background:#eff8f2;color:#276143}.mkt-columns{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(310px,.9fr);gap:16px;align-items:start}.mkt-panel{background:var(--mkt-bg);border:1px solid var(--mkt-line);border-radius:18px;padding:18px;box-shadow:0 8px 26px #24384b0d;min-width:0}.mkt-panel-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.mkt-panel-title>div>span{font-size:11px;color:var(--mkt-muted)}.mkt-panel-title h3{font-size:18px;margin:3px 0 0}.mkt-lock{font-size:10px;color:var(--mkt-green);border:1px solid #bdd9cb;background:#f1f8f4;padding:6px 9px;border-radius:30px;white-space:nowrap}.mkt-readonly form{opacity:.52;pointer-events:none}.mkt-page form label,.mkt-search{display:block;font-size:12px;font-weight:700;color:var(--mkt-ink);margin:0 0 12px}.mkt-page input,.mkt-page textarea,.mkt-page select{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--mkt-line);border-radius:10px;background:var(--mkt-bg);color:var(--mkt-ink);font:inherit;font-size:13px;outline:none;box-sizing:border-box}.mkt-page input:focus,.mkt-page textarea:focus,.mkt-page select:focus{border-color:#7994a9;box-shadow:0 0 0 3px #7793a91c}.mkt-page textarea{resize:vertical}.mkt-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mkt-map-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 9px}.mkt-map-tools span{font-size:10px;color:var(--mkt-muted);line-height:1.6}.mkt-map-wrap{position:relative;height:245px;border-radius:13px;overflow:hidden;background:#e8eef1;margin-bottom:12px;border:1px solid var(--mkt-line)}#mktMap{height:100%;width:100%;z-index:1}.mkt-map-fallback{display:none;position:absolute;inset:0;z-index:2;place-items:center;padding:24px;text-align:center;background:repeating-linear-gradient(135deg,#eff3f5,#eff3f5 12px,#e8eef1 12px,#e8eef1 24px);color:#526576;font-size:12px;line-height:1.8}.mkt-primary,.mkt-secondary,.mkt-actions button{border:0;border-radius:10px;padding:10px 14px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:transform .15s,opacity .15s}.mkt-primary{background:var(--mkt-accent);color:#fff}.mkt-secondary{background:var(--mkt-soft);border:1px solid var(--mkt-line);color:var(--mkt-ink)}.mkt-primary:hover,.mkt-secondary:hover{transform:translateY(-1px)}.mkt-primary:disabled{opacity:.55;cursor:wait}.mkt-form-actions{display:flex;gap:9px;margin:14px 0 8px}.mkt-privacy{color:var(--mkt-muted);font-size:10px;line-height:1.8}.mkt-search{margin-bottom:12px}.mkt-records{display:grid;gap:10px;max-height:780px;overflow:auto;padding:1px}.mkt-record{border:1px solid var(--mkt-line);border-radius:13px;padding:13px;background:var(--mkt-bg)}.mkt-record-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.mkt-record-head strong{display:block;font-size:14px}.mkt-record-head small{display:block;color:var(--mkt-muted);margin-top:4px;font-size:11px}.mkt-status{font-size:10px;color:#8a5720;background:#fff5e5;border:1px solid #f0dfbd;border-radius:20px;padding:5px 8px;white-space:nowrap}.mkt-record p{font-size:11px;color:var(--mkt-muted);line-height:1.7;margin:10px 0}.mkt-meta{display:flex;justify-content:space-between;gap:8px;color:var(--mkt-muted);font-size:10px}.mkt-actions{display:flex;gap:7px;margin-top:10px}.mkt-actions button{background:var(--mkt-soft);color:var(--mkt-ink);padding:7px 10px}.mkt-actions button.danger{color:#a53530}.mkt-detail{margin-top:12px;padding:11px;border-radius:10px;background:var(--mkt-soft);font-size:11px}.mkt-detail>b{font-size:12px}.mkt-detail dl{display:grid;grid-template-columns:88px 1fr;gap:5px 10px;margin:8px 0 0}.mkt-detail dt{color:var(--mkt-muted)}.mkt-detail dd{margin:0;overflow-wrap:anywhere}.mkt-empty,.mkt-loading{padding:35px 12px;text-align:center;color:var(--mkt-muted);font-size:12px;border:1px dashed var(--mkt-line);border-radius:12px}.mkt-foot{font-size:10px;color:var(--mkt-muted);text-align:center;margin-top:14px;line-height:1.8}
+html[data-theme="dark"] .mkt-page{--mkt-ink:#e2eaf0;--mkt-muted:#a7b5c1;--mkt-line:#344656;--mkt-bg:#1d2b37;--mkt-soft:#263744;--mkt-accent:#c45046;--mkt-green:#82c9a5}.dark .mkt-alert,html[data-theme="dark"] .mkt-alert{background:#1f372d;border-color:#385c49;color:#a9ddc0}.dark .mkt-alert.bad,html[data-theme="dark"] .mkt-alert.bad{background:#3a2424;border-color:#70413e;color:#f0aaa5}.dark .mkt-lock,html[data-theme="dark"] .mkt-lock{background:#20382e;border-color:#385c49;color:#a9ddc0}.dark .mkt-status,html[data-theme="dark"] .mkt-status{background:#3a3022;border-color:#645131;color:#efcd8d}.dark .mkt-map-wrap,html[data-theme="dark"] .mkt-map-wrap{background:#263744}
+@media(max-width:900px){.mkt-columns{grid-template-columns:1fr}.mkt-records{max-height:unset}}
+@media(max-width:520px){.mkt-page{padding:4px 0 22px}.mkt-hero{padding:18px 16px;border-radius:17px}.mkt-hero h2{font-size:23px}.mkt-stat{min-width:72px;padding:10px}.mkt-stat b{font-size:22px}.mkt-panel{padding:14px;border-radius:15px}.mkt-row{grid-template-columns:1fr;gap:0}.mkt-map-wrap{height:220px}.mkt-map-tools{align-items:flex-start;flex-direction:column}.mkt-form-actions>*{flex:1}.mkt-panel-title h3{font-size:16px}}
+@media(max-width:360px){.mkt-hero p{font-size:11px}.mkt-stat{min-width:62px;padding:8px}.mkt-lock{font-size:9px}}
+
+</style>
 <script>
-/* ورود مشترک امن؛ حالت آزمایش محلی فقط روی localhost/127.0.0.1 فعال می‌شود. */
-window.MECADES_SHARED_AUTH = !((location.hostname === 'localhost' || location.hostname === '127.0.0.1') && location.search.indexOf('localAuthTest=1') > -1);
+/* ورود مشترک امن؛ file:// فقط برای استفاده/آزمون آفلاینِ standalone محلی است. */
+window.MECADES_SHARED_AUTH = !(location.protocol === 'file:' || ((location.hostname === 'localhost' || location.hostname === '127.0.0.1') && location.search.indexOf('localAuthTest=1') > -1));
 window.MECADES_AUTH_API_URL = 'https://script.google.com/macros/s/AKfycbwElZff8nLb9dw2kSBmplkD9xtpO01XEOWOMpRHb_YQzVqRXj-b21_VQ7o5RFtYJby1rQ/exec';
 /* چیدمان پنل: cards (کارتی) | sidebar (کناری) */
 (function(){try{var L=localStorage.getItem('mecades_layout')||'cards';
@@ -1315,7 +1324,7 @@ document.documentElement.setAttribute('data-layout',L);}catch(e){document.docume
       <div class="brand-txt">
         <b>MECADES</b>
         <small>پنل مدیریت <i>·</i> طراحی مهندسی</small>
-        <span class="dash-version" data-ver>v.1.0.7</span>
+        <span class="dash-version" data-ver>v.1.0.8</span>
       </div>
     </div>
 
@@ -1325,6 +1334,7 @@ document.documentElement.setAttribute('data-layout',L);}catch(e){document.docume
       <a href="#/orders" data-perm="order.view"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6a1 1 0 0 1 1 1v1h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h1V4a1 1 0 0 1 1-1z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg> سفارش‌ها <span class="count" id="navBadge">۰</span></a>
       <a href="#/quick" data-perm="order.view"><svg class="i" viewBox="0 0 24 24"><path d="M13 2 4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg> کانال‌های ارتباطی</a>
       <a href="#/customers" data-perm="customer.view"><svg class="i" viewBox="0 0 24 24"><path d="M16 20v-1.5a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4V20"/><circle cx="9" cy="7" r="3.2"/><path d="M17 4.2a3.2 3.2 0 0 1 0 6.2M22 20v-1.5a4 4 0 0 0-3-3.8"/></svg> مشتریان</a>
+      <a href="#/marketing" data-perm="customer.view"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="m16 8 5-5"/></svg> بازاریابی</a>
 
       <span class="nav-label">مالی</span>
       <a href="#/accounting" data-perm="accounting.view"><svg class="i" viewBox="0 0 24 24"><path d="M20 8V6.5A1.5 1.5 0 0 0 18.5 5H5.5A1.5 1.5 0 0 0 4 6.5v11A1.5 1.5 0 0 0 5.5 19h13a1.5 1.5 0 0 0 1.5-1.5V16"/><path d="M21 11h-5a2 2 0 0 0 0 4h5a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1z"/></svg> حسابداری</a>
@@ -1349,7 +1359,7 @@ document.documentElement.setAttribute('data-layout',L);}catch(e){document.docume
         <button class="icon-btn sm" data-act="logout" title="خروج از حساب کاربری"><svg class="i" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></svg></button>
         <svg class="i" viewBox="0 0 24 24" data-act="open-cmdk" title="جستجوی سریع"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
       </div>
-      <div class="nav-ver">MECADES ADMIN SYSTEM <span class="ver-pill" data-ver>v.1.0.7</span></div>
+      <div class="nav-ver">MECADES ADMIN SYSTEM <span class="ver-pill" data-ver>v.1.0.8</span></div>
     </div>
   </aside>
 
@@ -1362,7 +1372,7 @@ document.documentElement.setAttribute('data-layout',L);}catch(e){document.docume
         <img class="tb-logo tb-logo-d" src="data:image/png;base64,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" width="34" height="29" alt="MECADES">
         <img class="tb-logo tb-logo-l" src="data:image/png;base64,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" width="34" height="29" alt="MECADES">
         <span class="tb-brand-txt"><b>MECADES</b><small>پنل مدیریت طراحی مهندسی</small></span>
-        <span class="ver-pill" data-ver>v.1.0.7</span>
+        <span class="ver-pill" data-ver>v.1.0.8</span>
       </a>
 
       <div class="tb-title" id="tbTitle"><h1>داشبورد</h1><p>نمای کلی وضعیت مکادیز</p></div>
@@ -1479,7 +1489,7 @@ window.icon = function (name, cls) {
 
   var KEY = 'mecades_admin_v2';
   /* نسخهٔ انتشار؛ با هر تغییر کد دستی افزایش می‌یابد، نه با ویرایش داده‌های کاربر. */
-  var VERSION = '1.0.7';
+  var VERSION = '1.0.8';
 
   /* ---------------- Jalali (شمسی) calendar ---------------- */
   var MONTHS = ['فروردین','اردیبهشت','خرداد','تیر','مرداد','شهریور','مهر','آبان','آذر','دی','بهمن','اسفند'];
@@ -2173,10 +2183,10 @@ window.icon = function (name, cls) {
       .then(function (txt) {
         var j; try { j = JSON.parse(txt); } catch (e) { j = null; }
         if (!j || !j.ok || !j.pong) throw new Error('اتصال به سرویس ورود ممکن نیست');
-        var v = String(j.script || '').split('.').map(Number), required = [1, 2, 0];
+        var v = String(j.script || '').split('.').map(Number), required = [1, 2, 1];
         for (var i = 0; i < 3; i++) {
           if ((v[i] || 0) > required[i]) break;
-          if ((v[i] || 0) < required[i]) throw new Error('سرویس مشترک هنوز به نسخهٔ ۱.۲.۰ به‌روزرسانی نشده است؛ ابتدا Apps Script را منتشر کنید');
+          if ((v[i] || 0) < required[i]) throw new Error('سرویس مشترک هنوز به نسخهٔ ۱.۲.۱ به‌روزرسانی نشده است؛ ابتدا Apps Script را منتشر کنید');
         }
         return true;
       }).catch(function (e) { sharedBackendReady = null; throw e; });
@@ -2368,6 +2378,17 @@ window.icon = function (name, cls) {
     isSetup: function () { return SHARED_MODE ? true : readUsers().length > 0; },
     sharedMode: SHARED_MODE,
     sessionToken: storedToken,
+    extendSession: function (expiresAt) {
+      try {
+        var raw = sessionStorage.getItem(SESSION_KEY) || localStorage.getItem(SESSION_KEY);
+        if (!raw) return;
+        var payload = JSON.parse(raw);
+        if (!payload || !payload.token || !Number(expiresAt)) return;
+        payload.expiresAt = Number(expiresAt);
+        sessionStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+        if (payload.remember) localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+      } catch (e) {}
+    },
     can: function (perm) {
       var u = readSession();
       if (!u) return false;
@@ -3314,6 +3335,131 @@ window.XLSXWriter = (function () {
   }
 
   return { book: book, sheet: sheet, build: build, blob: blob, download: download, zip: zip, crc32: crc32 };
+})();
+
+/* MECADES Marketing — encrypted visit records; all customer fields stay in memory until AES-GCM encryption. */
+(function () {
+  'use strict';
+  var API = window.MECADES_AUTH_API_URL || '';
+  var state = { key: null, token: '', records: [], selectedId: null, map: null, marker: null, layer: null, active: false, controller: null, started: false };
+  var LEAFLET_CSS = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+  var LEAFLET_JS = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
+  var F = ['name', 'phone', 'company', 'notes', 'latitude', 'longitude', 'address', 'visitAt', 'status'];
+
+  function esc(v) { return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]); }); }
+  function fa(v) { return String(v == null ? '' : v).replace(/[0-9]/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[+d]; }); }
+  function asciiDigits(v) { return String(v == null ? '' : v).replace(/[۰-۹٠-٩]/g,function(d){return String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)>=0?'۰۱۲۳۴۵۶۷۸۹'.indexOf(d):'٠١٢٣٤٥٦٧٨٩'.indexOf(d));}).replace(/[٫٬]/g,function(c){return c==='٫'?'.':'';}); }
+  function clearKey() { state.key = null; state.token = ''; state.records = []; }
+  function canWrite() { return !!(window.MECADES && MECADES.auth && MECADES.auth.can('customer.manage')); }
+  function destroyMap() {
+    if (state.map) { try { state.map.off(); state.map.remove(); } catch (e) {} }
+    state.map = null; state.marker = null; state.layer = null;
+  }
+  function onLeave() { state.active = false; state.started = false; state.selectedId = null; clearKey(); destroyMap(); var root=document.getElementById('view'), panel=root&&root.querySelector('.mkt-page'); if(panel){panel.querySelectorAll('input,textarea').forEach(function(el){el.value='';});var records=panel.querySelector('#mktRecords');if(records)records.textContent='';} if (state.controller) { try { state.controller.abort(); } catch (e) {} state.controller = null; } }
+  function endpoint() { return API; }
+  function post(action, payload) {
+    if (!endpoint()) return Promise.reject(new Error('نشانی سرویس مرکزی ورود تنظیم نشده است.'));
+    if (!window.MECADES || !MECADES.auth || !MECADES.auth.current() || !MECADES.auth.sessionToken())
+      return Promise.reject(new Error('برای استفاده از بازاریابی باید ابتدا وارد پنل شوید.'));
+    var body = Object.assign({ action: 'axis.marketing.' + action, sessionToken: MECADES.auth.sessionToken(), marketingToken: state.token }, payload || {});
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    if (ctrl) state.controller = ctrl;
+    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 22000);
+    return fetch(endpoint(), { method: 'POST', cache: 'no-store', redirect: 'follow', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body), signal: ctrl ? ctrl.signal : undefined })
+      .then(function (r) { return r.text(); }).then(function (t) {
+        var j; try { j = JSON.parse(t); } catch (e) { throw new Error('پاسخ سرویس قابل‌خواندن نیست؛ Apps Script و اتصال اینترنت را بررسی کنید.'); }
+        if (!j.ok) throw new Error(j.error || 'درخواست انجام نشد.');
+        if (j.expiresAt && window.MECADES && MECADES.auth && MECADES.auth.extendSession) MECADES.auth.extendSession(j.expiresAt);
+        return j;
+      }).catch(function (e) {
+        if (e && e.name === 'AbortError') throw new Error('زمان درخواست تمام شد؛ اتصال را بررسی و دوباره تلاش کنید.');
+        throw new Error((e && e.message) || 'ارتباط با سرویس مرکزی برقرار نشد.');
+      }).finally(function () { clearTimeout(timer); if (state.controller === ctrl) state.controller = null; });
+  }
+  function fromB64(s) { var x = atob(s); var a = new Uint8Array(x.length); for (var i=0;i<x.length;i++) a[i]=x.charCodeAt(i); return a; }
+  function toB64(a) { var s=''; for(var i=0;i<a.length;i++) s += String.fromCharCode(a[i]); return btoa(s); }
+  function importKey(b64) { return crypto.subtle.importKey('raw', fromB64(b64), {name:'AES-GCM'}, false, ['encrypt','decrypt']); }
+  function encryptObj(obj, id) {
+    var iv = crypto.getRandomValues(new Uint8Array(12));
+    return crypto.subtle.encrypt({name:'AES-GCM',iv:iv,additionalData:new TextEncoder().encode(id),tagLength:128}, state.key, new TextEncoder().encode(JSON.stringify(obj)))
+      .then(function (buf) { return { iv:toB64(iv), ciphertext:toB64(new Uint8Array(buf)) }; });
+  }
+  function decryptRow(row) {
+    return crypto.subtle.decrypt({name:'AES-GCM',iv:fromB64(row.iv),additionalData:new TextEncoder().encode(row.id),tagLength:128},state.key,fromB64(row.ciphertext))
+      .then(function (buf) { var d=JSON.parse(new TextDecoder().decode(buf)); d.id=row.id; d.createdAt=row.createdAt; d.updatedAt=row.updatedAt; d.createdBy=row.createdBy; return d; });
+  }
+  function randomId() { return (crypto.randomUUID ? crypto.randomUUID() : 'mkt-'+Date.now().toString(36)+'-'+Array.prototype.map.call(crypto.getRandomValues(new Uint8Array(16)),function(x){return x.toString(16).padStart(2,'0');}).join('')); }
+  function openSession() {
+    if (!crypto || !crypto.subtle) return Promise.reject(new Error('برای رمزنگاری امن، این پنل را در مرورگر به‌روز و از HTTPS باز کنید.'));
+    return post('open', {}).then(function (r) { state.token = r.marketingToken; return importKey(r.dataKey).then(function(k){state.key=k;}); });
+  }
+  function loadRecords() {
+    return post('list', {}).then(function(r){
+      return Promise.all((r.records||[]).map(function(row){return decryptRow(row).catch(function(){return null;});})).then(function(all){state.records=all.filter(Boolean).sort(function(a,b){return Number(b.visitAt||0)-Number(a.visitAt||0);});});
+    });
+  }
+  function card(d) {
+    var expanded=state.selectedId===d.id;
+    var detail=expanded?'<div class="mkt-detail"><b>جزئیات مراجعه</b><dl><dt>نام</dt><dd>'+esc(d.name||'—')+'</dd><dt>شماره تماس</dt><dd>'+esc(d.phone||'—')+'</dd><dt>شرکت</dt><dd>'+esc(d.company||'—')+'</dd><dt>نشانی</dt><dd>'+esc(d.address||'—')+'</dd><dt>موقعیت</dt><dd>'+esc(d.latitude==null?'—':fa(d.latitude))+'، '+esc(d.longitude==null?'—':fa(d.longitude))+'</dd><dt>یادداشت</dt><dd>'+esc(d.notes||'—')+'</dd></dl></div>':'';
+    return '<article class="mkt-record"><div class="mkt-record-head"><div><strong>'+esc(d.name||'مراجعهٔ بدون نام')+'</strong><small>'+esc(d.company||'مخاطب حضوری')+'</small></div><span class="mkt-status">'+esc(d.status||'پیگیری')+'</span></div><p>'+esc(d.address||'نشانی ثبت نشده')+'</p><div class="mkt-meta"><span>'+esc(d.phone||'بدون شماره')+'</span><span>'+fa(new Date(Number(d.visitAt||Date.now())).toLocaleDateString('fa-IR'))+'</span></div>'+detail+'<div class="mkt-actions"><button type="button" data-mkt-view="'+esc(d.id)+'">'+(expanded?'بستن جزئیات':'جزئیات')+'</button>'+(canWrite()?'<button type="button" class="danger" data-mkt-delete="'+esc(d.id)+'">حذف</button>':'')+'</div></article>';
+  }
+  function view() {
+    return '<section class="mkt-page" dir="rtl"><div class="mkt-hero"><div><span class="mkt-eyebrow">MECADES · ارتباطات میدانی</span><h2>بازاریابی و مراجعات حضوری</h2><p>ثبت امن تماس‌های حضوری، موقعیت و پیگیری مشتری</p></div><div class="mkt-stat"><b id="mktCount">۰</b><small>مراجعهٔ ثبت‌شده</small></div></div>'+
+      '<div class="mkt-alert" role="status" id="mktMessage">اطلاعات مشتری قبل از ارسال با AES‑GCM رمز می‌شود؛ دادهٔ خام در مرورگر ذخیره نمی‌شود.</div>'+
+      '<div class="mkt-columns"><section class="mkt-panel"><div class="mkt-panel-title"><div><span>فرم ثبت</span><h3>مراجعهٔ جدید</h3></div><span class="mkt-lock">رمزنگاری فعال</span></div>'+
+      '<form id="mktForm" autocomplete="off"><label>نام مخاطب<input name="name" maxlength="100" required placeholder="نام و نام خانوادگی"></label><div class="mkt-row"><label>شماره تماس<input name="phone" inputmode="tel" maxlength="30" placeholder="اختیاری"></label><label>شرکت / مجموعه<input name="company" maxlength="120" placeholder="اختیاری"></label></div>'+
+      '<label>نشانی یا توضیح محل<input name="address" maxlength="300" id="mktAddress" placeholder="با انتخاب نقطه تکمیل می‌شود"></label><div class="mkt-map-tools"><button type="button" class="mkt-secondary" id="mktGps">ثبت موقعیت فعلی من</button><span>موقعیت فقط پس از تأیید مرورگر خوانده می‌شود.</span></div><div class="mkt-map-wrap"><div id="mktMap" aria-label="نقشهٔ انتخاب محل مراجعه"></div><div class="mkt-map-fallback" id="mktMapFallback">نقشه بارگیری نشد یا آفلاین هستید. ثبت مراجعه بدون نقشه ادامه دارد؛ مختصات را می‌توانید وارد کنید.</div></div>'+
+      '<div class="mkt-row"><label>عرض جغرافیایی<input name="latitude" id="mktLat" inputmode="decimal" placeholder="مثلاً ۳۵٫۷"></label><label>طول جغرافیایی<input name="longitude" id="mktLng" inputmode="decimal" placeholder="مثلاً ۵۱٫۴"></label></div><label>یادداشت پیگیری<textarea name="notes" maxlength="1000" rows="3" placeholder="نیاز، محصول موردنظر، اقدام بعدی…"></textarea></label><label>وضعیت<select name="status"><option>نیازمند پیگیری</option><option>تماس برقرار شد</option><option>پیشنهاد ارسال شد</option><option>تبدیل به مشتری</option><option>بسته شد</option></select></label><div class="mkt-form-actions"><button type="submit" class="mkt-primary" id="mktSubmit">رمزنگاری و ثبت</button><button type="reset" class="mkt-secondary">پاک‌کردن فرم</button></div><small class="mkt-privacy">نام، تماس، شرکت، یادداشت و موقعیت فقط به‌صورت رمز‌شده در شیت جداگانه نگهداری می‌شود.</small></form></section>'+
+      '<section class="mkt-panel"><div class="mkt-panel-title"><div><span>دفتر مراجعات</span><h3>مخاطبان ثبت‌شده</h3></div><button type="button" class="mkt-secondary" id="mktRefresh">بازخوانی</button></div><label class="mkt-search">جست‌وجو در این نشست<input id="mktSearch" type="search" placeholder="نام، شرکت یا شماره…" autocomplete="off"></label><div id="mktRecords" class="mkt-records"><div class="mkt-loading">در حال بارگیری امن…</div></div></section></div><div class="mkt-foot">اطلاعات رمز‌شده فقط توسط نشست مجاز همین پنل قابل خواندن است. از این صفحه خارج شوید تا کلید موقت پاک شود.</div></section>';
+  }
+  function notify(text, bad) { var el=document.getElementById('mktMessage'); if(el){el.textContent=text;el.classList.toggle('bad',!!bad);el.classList.toggle('good',!bad);} }
+  function renderList() {
+    var box=document.getElementById('mktRecords'); if(!box)return;
+    var q=((document.getElementById('mktSearch')||{}).value||'').trim().toLocaleLowerCase();
+    var list=state.records.filter(function(d){return !q||[d.name,d.phone,d.company,d.address,d.notes].join(' ').toLocaleLowerCase().indexOf(q)>-1;});
+    var count=document.getElementById('mktCount');if(count)count.textContent=fa(state.records.length);
+    box.innerHTML=list.length?list.map(card).join(''):'<div class="mkt-empty">هنوز مراجعه‌ای ثبت نشده است.</div>';
+  }
+  function setPoint(lat,lng) {
+    document.getElementById('mktLat').value=fa(lat);document.getElementById('mktLng').value=fa(lng);
+    if(state.map){ if(state.marker)state.marker.setLatLng([lat,lng]);else state.marker=window.L.marker([lat,lng]).addTo(state.map); state.map.setView([lat,lng],15); }
+    post('reverse',{latitude:Number(lat),longitude:Number(lng)}).then(function(r){if(r.address)document.getElementById('mktAddress').value=r.address;}).catch(function(){notify('مختصات ثبت شد؛ نشانی خودکار در دسترس نیست، می‌توانید دستی وارد کنید.',false);});
+  }
+  function loadMap() {
+    var fallback=document.getElementById('mktMapFallback');
+    if(window.L){initMap();return;}
+    var link=document.querySelector('link[data-mkt-leaflet]');if(!link){link=document.createElement('link');link.rel='stylesheet';link.href=LEAFLET_CSS;link.dataset.mktLeaflet='1';document.head.appendChild(link);}
+    var script=document.querySelector('script[data-mkt-leaflet]');
+    function failed(){if(fallback)fallback.style.display='grid';} link.onerror=failed;
+    if(script){script.addEventListener('load',initMap,{once:true});script.addEventListener('error',failed,{once:true});return;}
+    script=document.createElement('script');script.src=LEAFLET_JS;script.async=true;script.dataset.mktLeaflet='1';script.onload=initMap;script.onerror=failed;document.head.appendChild(script);
+    setTimeout(function(){if(!window.L)failed();},10000);
+    function initMap(){ if(!state.active||!document.getElementById('mktMap')||!window.L)return;try{if(fallback)fallback.style.display='none';state.map=L.map('mktMap',{scrollWheelZoom:false}).setView([35.7153,51.4043],11);state.layer=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(state.map);state.layer.on('tileerror',function(){if(fallback){fallback.textContent='نقشهٔ پایه در دسترس نیست؛ ثبت مراجعه و ورود دستی مختصات همچنان فعال است.';fallback.style.display='grid';}});if(canWrite())state.map.on('click',function(e){setPoint(e.latlng.lat.toFixed(6),e.latlng.lng.toFixed(6));});setTimeout(function(){if(state.map)state.map.invalidateSize();},100);}catch(e){failed();}}
+  }
+  function bind() {
+    var form=document.getElementById('mktForm');
+    document.getElementById('mktSearch').addEventListener('input',renderList);
+    document.getElementById('mktRefresh').addEventListener('click',function(){loadRecords().then(renderList).catch(function(e){notify(e.message,true);});});
+    document.getElementById('mktGps').addEventListener('click',function(){if(!navigator.geolocation){notify('این مرورگر موقعیت‌یابی را پشتیبانی نمی‌کند.',true);return;}if(!confirm('برای تعیین محل مراجعه، موقعیت فعلی دستگاه شما خوانده می‌شود. اجازه می‌دهید؟'))return;notify('در انتظار اجازهٔ مرورگر برای موقعیت مکانی…');navigator.geolocation.getCurrentPosition(function(p){setPoint(p.coords.latitude.toFixed(6),p.coords.longitude.toFixed(6));},function(){notify('دریافت موقعیت ناموفق بود؛ مجوز و تنظیمات مکان را بررسی کنید.',true);},{enableHighAccuracy:true,timeout:12000,maximumAge:60000});});
+    form.addEventListener('reset',function(){setTimeout(function(){if(state.marker&&state.map){state.map.removeLayer(state.marker);state.marker=null;}},0);});
+    form.addEventListener('submit',function(e){e.preventDefault();var fd=new FormData(form), raw={};F.forEach(function(k){raw[k]=String(fd.get(k)||'').trim();});raw.visitAt=Date.now();
+      if(!raw.name){notify('نام مخاطب را وارد کنید.',true);return;}
+      raw.latitude=asciiDigits(raw.latitude);raw.longitude=asciiDigits(raw.longitude);var lat=raw.latitude===''?null:Number(raw.latitude),lng=raw.longitude===''?null:Number(raw.longitude);if((lat!==null&&(!isFinite(lat)||lat < -90||lat>90))||(lng!==null&&(!isFinite(lng)||lng < -180||lng>180))){notify('مختصات واردشده معتبر نیست.',true);return;}raw.latitude=lat;raw.longitude=lng;
+      var id=randomId(), idem=id, btn=document.getElementById('mktSubmit');btn.disabled=true;btn.textContent='در حال رمزنگاری…';
+      encryptObj(raw,id).then(function(enc){return post('save',{record:{id:id,iv:enc.iv,ciphertext:enc.ciphertext,idempotencyKey:idem}});}).then(function(){state.records.unshift(Object.assign({},raw,{id:id,createdAt:Date.now(),updatedAt:Date.now()}));form.reset();renderList();notify('مراجعه با موفقیت و به‌شکل رمز‌شده ثبت شد.');}).catch(function(err){notify(err.message,true);}).finally(function(){btn.disabled=false;btn.textContent='رمزنگاری و ثبت';});
+    });
+    document.getElementById('mktRecords').addEventListener('click',function(e){var del=e.target.closest('[data-mkt-delete]'),show=e.target.closest('[data-mkt-view]');if(del){var id=del.getAttribute('data-mkt-delete');if(!confirm('آیا از حذف این مراجعه مطمئن هستید؟ این کار برگشت‌پذیر نیست.'))return;post('delete',{id:id}).then(function(){state.records=state.records.filter(function(x){return x.id!==id;});renderList();notify('مراجعه حذف شد.');}).catch(function(x){notify(x.message,true);});}else if(show){var id=show.getAttribute('data-mkt-view');state.selectedId=state.selectedId===id?null:id;renderList();}});
+  }
+  function init() {
+    if(state.started)return; state.started=true;state.active=true;
+    if(!MECADES.auth.current()){notify('برای دسترسی به بازاریابی باید وارد پنل باشید.',true);return;}
+    bind();loadMap();
+    if(!canWrite()){var form=document.getElementById('mktForm'),panel=form&&form.closest('.mkt-panel');if(panel)panel.classList.add('mkt-readonly');if(form)form.querySelectorAll('input,textarea,select,button').forEach(function(el){el.disabled=true;});notify('حساب شما فقط اجازهٔ مشاهدهٔ مراجعات را دارد؛ ثبت و حذف برای این نقش غیرفعال است.');}
+    openSession().then(loadRecords).then(renderList).catch(function(e){notify(e.message,true);var box=document.getElementById('mktRecords');if(box)box.innerHTML='<div class="mkt-empty">اطلاعات بارگیری نشد؛ وضعیت ورود یا اتصال را بررسی کنید.</div>';});
+  }
+  document.addEventListener('click', function(e){var logout=e.target.closest('[data-act="logout"]');if(logout)onLeave();}, true);
+  window.addEventListener('pagehide', onLeave);
+  window.MecadesMarketing={view:view,init:init,onLeave:onLeave};
 })();
 
 /* =====================================================================
@@ -5208,18 +5354,26 @@ window.XLSXWriter = (function () {
     settings: ['تنظیمات', 'پیکربندی پنل'],
     users: ['کاربران', 'حساب‌های کاربری و سطح دسترسی'],
     user: ['گزارش کارکرد کاربر', 'سفارش‌ها و پرداختی‌های ثبت‌شده'],
-    profile: ['مشخصات من', 'اطلاعات تماس و شماره حساب']
+    profile: ['مشخصات من', 'اطلاعات تماس و شماره حساب'],
+    marketing: ['بازاریابی', 'ثبت و پیگیری مراجعات حضوری']
   };
   var ROUTE_PERM = {
     dashboard: 'dashboard.view', orders: 'order.view', order: 'order.view', 'new-order': 'order.create',
     quick: 'order.view', customers: 'customer.view', customer: 'customer.view',
     accounting: 'accounting.view', reports: 'reports.view', services: 'service.view',
     projects: 'project.view', users: 'user.manage', user: 'profile.view',
-    settings: 'settings.view', profile: 'profile.view'
+    settings: 'settings.view', profile: 'profile.view', marketing: 'customer.view'
   };
+  var lastRenderedRoute = null;
   function render() {
-    if (!Auth.current()) { showAuth(Auth.isSetup() ? 'login' : 'setup'); return; }
+    if (!Auth.current()) {
+      if (lastRenderedRoute === 'marketing' && window.MecadesMarketing) window.MecadesMarketing.onLeave();
+      lastRenderedRoute = null;
+      showAuth(Auth.isSetup() ? 'login' : 'setup'); return;
+    }
     var r = currentRoute();
+    if (lastRenderedRoute === 'marketing' && r.name !== 'marketing' && window.MecadesMarketing) window.MecadesMarketing.onLeave();
+    lastRenderedRoute = r.name;
     var need = ROUTE_PERM[r.name];
     var html = '';
     if (need && !Auth.can(need)) {
@@ -5242,9 +5396,10 @@ window.XLSXWriter = (function () {
       return;
     }
     var fn = views[r.name] || views.dashboard;
-    try { html = fn(r.id); } catch (e) { html = '<div class="card"><div class="card-body">' + emptyBox('خطا در نمایش صفحه', String(e && e.message), 'x') + '</div></div>'; }
+    try { html = r.name === 'marketing' && window.MecadesMarketing ? window.MecadesMarketing.view() : fn(r.id); } catch (e) { html = '<div class="card"><div class="card-body">' + emptyBox('خطا در نمایش صفحه', String(e && e.message), 'x') + '</div></div>'; }
     viewEl.innerHTML = html;
     enhanceTables(viewEl);
+    if (r.name === 'marketing' && window.MecadesMarketing) window.MecadesMarketing.init();
     viewEl.classList.remove('fade-in'); void viewEl.offsetWidth; viewEl.classList.add('fade-in');
     var t = TITLES[r.name] || TITLES.dashboard;
     var tt = document.getElementById('tbTitle');
@@ -6105,6 +6260,7 @@ window.XLSXWriter = (function () {
     { go: '#/orders',     ic: 'orders', t: 'سفارش‌ها',          d: 'ثبت، پیگیری و مدیریت سفارش‌های طراحی', perm: 'order.view', badge: true },
     { go: '#/quick',      ic: 'bolt',   t: 'کانال‌های ارتباطی', d: 'ثبت سریع سفارش و پیام‌های دریافتی',    perm: 'order.view' },
     { go: '#/customers',  ic: 'users',  t: 'مشتریان',          d: 'پرونده مشتریان، تماس و سابقه سفارش',    perm: 'customer.view' },
+    { go: '#/marketing', ic: 'target', t: 'بازاریابی', d: 'ثبت و پیگیری مراجعات حضوری روی نقشه', perm: 'customer.view' },
     { go: '#/accounting', ic: 'wallet', t: 'حسابداری',         d: 'پرداخت‌ها، پیش‌پرداخت و مانده حساب‌ها',  perm: 'accounting.view' },
     { go: '#/reports',    ic: 'chart',  t: 'گزارش‌ها',          d: 'گزارش درآمد، ساعات کارکرد و عملکرد',    perm: 'reports.view' },
     { go: '#/services',   ic: 'layers', t: 'خدمات و نرخ‌نامه', d: 'خدمات، تعرفه ساعتی و قیمت‌گذاری',       perm: 'service.view' },
@@ -6230,5 +6386,5 @@ window.XLSXWriter = (function () {
 })();
 
 </script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a4c81e4f4be3c72b',t:'MTc5MjMzMjU0MQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65382dbabfb8cf9',t:'MTc5NjQ3ODUzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65382dbabfb8cf9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
