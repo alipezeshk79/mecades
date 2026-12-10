@@ -362,8 +362,7 @@ window.XLSXWriter = (function () {
 
   /* ---------- ساخت کتاب کاری ---------- */
   function versionOf(st) {
-    var rev = (st && st.rev) || 0;
-    return '1.0.' + rev;
+    return window.Store && window.Store.version ? window.Store.version() : '1.0.6';
   }
   function buildWorkbook(state) {
     var st = state || defaultState();
@@ -452,7 +451,6 @@ window.XLSXWriter = (function () {
     Object.keys(sett).forEach(function (k) { uRows.push([k, String(sett[k])]); });
     uRows.push([]);
     uRows.push(['نسخه پنل', 'v.' + versionOf(st)]);
-    uRows.push(['شمارهٔ ویرایش', num((st && st.rev) || 0) + ' ویرایش']);
     window.XLSXWriter.sheet(wb, 'کاربران و تنظیمات', uRows, { widths: [18, 20, 20, 16, 12, 16, 16] });
 
     return wb;
